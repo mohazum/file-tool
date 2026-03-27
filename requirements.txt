@@ -1,0 +1,12 @@
+# File Splitter Dependencies
+# The application uses only Python standard library modules.
+# Optional dependencies for enhanced features:
+
+# Enhanced drag-and-drop support (optional)
+# tkinterdnd2>=0.3.0
+
+# Testing (optional, for development)
+# pytest>=7.0.0
+
+# Building standalone executables (optional)
+# pyinstaller>=5.0.0
